@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <!-- NTU Pink Brand (from logo) -->
+        <color name="ntu_pink">#E4055B</color>
+        <color name="ntu_pink_dark">#AB0344</color>
+        <color name="ntu_pink_light">#FA2879</color>
+
+        <!-- Neutrals -->
+        <color name="white">#FFFFFF</color>
+        <color name="black">#000000</color>
+
+        <!-- App backgrounds -->
+        <color name="ntu_bg_light">#F7F7F9</color>
+        <color name="ntu_bg_dark">#121212</color>
+
+        <!-- Surfaces -->
+        <color name="ntu_surface_light">#FFFFFF</color>
+        <color name="ntu_surface_dark">#1E1E1E</color>
+
+</resources>

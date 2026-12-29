@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Dark theme overrides -->
+    <style name="Base.Theme.NTUSmartCampus" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Keep brand pink in dark mode too -->
+        <item name="colorPrimary">@color/ntu_pink</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/ntu_pink_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Dark backgrounds / surfaces -->
+        <item name="android:colorBackground">@color/ntu_bg_dark</item>
+        <item name="colorSurface">@color/ntu_surface_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/ntu_bg_dark</item>
+
+    </style>
+
+    <style name="Theme.NTUSmartCampus" parent="Base.Theme.NTUSmartCampus" />
+
+</resources>
